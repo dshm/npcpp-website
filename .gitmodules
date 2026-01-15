@@ -1,0 +1,6 @@
+[submodule "npcpp-tutorial"]
+	path = npcpp-tutorial
+	url = https://github.com/LiYijin/npcpp-tutorial.git
+[submodule "npcpp-playground"]
+	path = npcpp-playground
+	url = https://github.com/LiYijin/npcpp-playground.git
