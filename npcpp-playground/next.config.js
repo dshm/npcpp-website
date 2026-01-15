@@ -1,0 +1,40 @@
+// /** @type {import('next').NextConfig} */
+// const nextConfig = {
+//   reactStrictMode: true,
+//   webpack: (config) => {
+//     config.resolve.fallback = { fs: false, path: false };
+//     return config;
+//   },
+// }
+
+// module.exports = nextConfig
+
+
+
+
+
+
+
+
+
+const nextConfig = {
+  reactStrictMode: true,
+
+  basePath: '/PLAYGROUND',
+  assetPrefix: '/PLAYGROUND/',
+
+  trailingSlash: true,   // ⭐ 关键
+
+  webpack: (config) => {
+    config.resolve.fallback = {
+      ...(config.resolve.fallback || {}),
+      fs: false,
+      path: false,
+    };
+    return config;
+  },
+};
+
+module.exports = nextConfig;
+
+

@@ -52,7 +52,8 @@
                 <div class="hero-actions">
 
                     <div class="hero-action-cards">
-                        <a href="http://localhost:8000" class="hero-action-card tutorial-hero-card" target="_blank">
+                        <!-- <a href="http://localhost:8000" class="hero-action-card tutorial-hero-card" target="_blank"> -->
+                        <a href="javascript:void(0)" class="hero-action-card tutorial-hero-card" target="_blank" onclick="openDoc()">
                             <div class="hero-card-icon">
                                 <i class="fas fa-book-open"></i>
                             </div>
@@ -70,7 +71,8 @@
                             </div>
                         </a>
 
-                        <a href="http://localhost:3000" class="hero-action-card ide-hero-card" target="_blank">
+                        <!-- <a href="http://localhost:3000" class="hero-action-card ide-hero-card" target="_blank"> -->
+                        <a href="javascript:void(0)" class="hero-action-card ide-hero-card" target="_blank" onclick="openIDE()">
                             <div class="hero-card-icon">
                                 <i class="fas fa-laptop-code"></i>
                             </div>
@@ -124,6 +126,29 @@
         </div>
     </footer>
 
+    <script>
+    function openDoc() {
+        const protocol = window.location.protocol;   // http: 或 https:
+        const hostname = window.location.hostname;   // 当前 IP 或域名
+        const url = `${protocol}//${hostname}:8000/DOC`;
+        
+        // window.open(url, '_blank');
+        window.location.href = url;
+    }
+    </script>
+
+    <script>
+    function openIDE() {
+        const protocol = window.location.protocol;   // http: 或 https:
+        const hostname = window.location.hostname;   // 当前 IP 或域名
+        const url = `${protocol}//${hostname}:8000/PLAYGROUND`;
+        
+        // window.open(url, '_blank');
+        window.location.href = url;
+    }
+    </script>
+
     <script src="assets/js/script.js"></script>
 </body>
 </html>
+
